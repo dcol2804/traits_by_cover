@@ -1,0 +1,20 @@
+# Large data files: archived on figshare or downloaded from their original sources (see README)
+cleaned plot data/cleaned_plots.csv
+cleaned plot data/individual_species_data.csv
+cleaned plot data/neat_species_cover.csv
+cleaned plot data/plot_level_data.csv
+cleaned plot data/individual_species_data_voronoi.csv
+Data standardisation/manual standardisation input files/aggregateOrganismObservation_cover_standardised_full.csv
+Data standardisation/manual standardisation input files/APC-taxon-*.csv
+Data standardisation/raw HAVplot data/*.csv
+Veg_data/NVIS_V7_0_AUST_RASTERS_EXT_ALL/
+data/
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+Rplots.pdf
+
+# Office lock files
+~$*

@@ -1,0 +1,11 @@
+property,species_count,plot_count
+Full floristics and cover,16969,132260
+Area recorded,16577,111622
+Area < 20000 m2,16576,111597
+At least 90% of records with a known growth form,16302,107322
+Condense plots with the same coordinates,16229,103382
+Remove questionable plots,16199,102571
+After 1980,12473,97709
+Remove records without an accepted genus or species name,12473,97709
+without an NVIS vegetation group assigned,12393,97356
+Within study area,11448,97002

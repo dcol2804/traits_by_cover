@@ -1,0 +1,39 @@
+trait_value,Frequency,example_species,value_used,notes
+herb,1906,Acaena echinata,herb,
+shrub,1044,Abutilon auritum,shrub,
+graminoid,507,Abildgaardia ovata,graminoid,
+shrub tree,502,Abroma molle,shrub tree,
+tree,496,Acacia auriculiformis,tree,
+tussock,382,Agrostis venusta,graminoid,
+fern,147,Abrodictyum brassii,fern,
+climber_woody,129,Abrus precatorius,climber_woody,
+climber_herbaceous,115,Ampelocissus acetosa,climber_herbaceous,
+herb shrub,93,Achyranthes aspera,herb,Mostly large herbs
+herb subshrub,64,Abelmoschus manihot,herb,Mostly large herbs
+climber_herbaceous herb,59,Antigonon leptopus,climber_herbaceous,
+climber_woody shrub,53,Allamanda cathartica,climber_woody,
+shrub subshrub,50,Acacia baueri,shrub,Take the maximum potential 
+palmoid,37,Aloe arborescens,palmoid,
+subshrub,35,Bossiaea prostrata,shrub,Mostly small shrubs
+mallee tree,24,Corymbia dichromophloia,tree,Mallee is a type of tree
+hummock,17,Eriachne mucronata,graminoid,
+lycophyte,15,Lycopodiella cernua,herb,
+basal_large,11,Agave sisalana,palmoid,Macrozamias and Agaves
+climber_woody shrub tree,8,Allophylus cobbe,tree,Often final growth form is a tree
+fern palmoid,8,Angiopteris evecta,fern,useful to keep all ferns so we know not to use seed mass
+geophyte,8,Amorphophallus galbra,herb,
+herb shrub subshrub,8,Abutilon fraseri,herb,large herbs
+mallee,5,Eucalyptus albopurpurea,tree,Mallee is a type of tree
+climber_woody tree,4,Ficus drupacea,tree,Often final growth form is a tree
+climber fern,3,Lygodium flexuosum,fern,useful to keep all ferns so we know not to use seed mass
+basal_large palmoid,2,Pandanus tectorius,palmoid,
+climber_herbaceous climber_woody,2,Ipomoea abrupta,climber_woody,Most advanced growth form
+climber_herbaceous subshrub,2,Comesperma volubile,climber_herbaceous,
+basal_large herb,1,Corynotheca micrantha,herb,
+climber shrub,1,Eustrephus latifolius,climber_herbaceous,
+climber_herbaceous graminoid,1,Tetrarrhena juncea,graminoid,
+climber_herbaceous herb shrub,1,Ipomoea costata,shrub,
+climber_herbaceous herb subshrub,1,Hardenbergia violacea,climber_herbaceous,
+climber_woody shrub subshrub,1,Alyxia spicata,climber_woody,
+climber_woody subshrub,1,Cynanchum viminale,climber_woody,
+herb shrub tree,1,Ricinus communis,herb,
