@@ -15,9 +15,9 @@ The large data files are not stored in this repository. They are archived on fig
 | `cleaned plot data/individual_species_data.csv` | figshare (made by `scripts/1_Infer coverage of each species.R`) |
 | `cleaned plot data/plot_level_data.csv` | figshare (made by `scripts/1_Infer coverage of each species.R`) |
 | `Data standardisation/manual standardisation input files/aggregateOrganismObservation_cover_standardised_full.csv` | figshare (made by `Data standardisation/1_standardise_cover_and_taxonomy.R`) |
-| `Data standardisation/raw HAVplot data/` (create this folder; `aggregateOrganismObservation.csv`, `plot.csv`, `plotObservation.csv`, `project.csv`) | HAVPlot dataset [HAVPlot reference/DOI, URL] |
-| `Data standardisation/manual standardisation input files/APC-taxon-2025-04-14-5256.csv` | Australian Plant Census taxon export, 14 April 2025 [URL] |
-| `Veg_data/NVIS_V7_0_AUST_RASTERS_EXT_ALL/` | NVIS Version 7.0, extant MVG raster (Australian Government DCCEEW) [URL] |
+| `Data standardisation/raw HAVplot data/` (create this folder; `aggregateOrganismObservation.csv`, `plot.csv`, `plotObservation.csv`, `project.csv`) | HAVPlot dataset [(https://doi.org/10.25919/5cex-4s70)] |
+| `Data standardisation/manual standardisation input files/APC-taxon-2025-04-14-5256.csv` | Australian Plant Census taxon export, 14 April 2025 [(https://biodiversity.org.au/nsl/services/export/index)] |
+| `Veg_data/NVIS_V7_0_AUST_RASTERS_EXT_ALL/` | NVIS Version 7.0, extant MVG raster (Australian Government DCCEEW) [https://www.dcceew.gov.au/environment/environment-information-australia/discover-datasets/national-vegetation-information-system/data-products)] |
 
 If you only want to reproduce the main results, the figshare files are enough to run `scripts/` from step 1. The raw HAVPlot, APC and NVIS files are needed to re-run the data standardisation and script 1 (NVIS), and for `6_Manuscript_numbers.R` (`plot.csv`, APC). AusTraits 7.0.0 should be downloaded from the `austraits` R package
 ## Running the analysis
