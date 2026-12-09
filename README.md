@@ -6,7 +6,7 @@ This repository estimates the total vegetation cover of each plant species acros
 
 ## Data
 
-The large data files are not stored in this repository. They are archived on figshare: **[figshare DOI]**. Download them and put each file at the path shown below, relative to the repository root.
+The large data files are not stored in this repository. They are archived on figshare: **10.6084/m9.figshare.30889301**. Download them and put each file at the path shown below, relative to the repository root.
 
 | File | Source |
 |---|---|
